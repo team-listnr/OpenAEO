@@ -1,0 +1,457 @@
+{
+  "brand": "Voicely",
+  "domain": "voicely.example",
+  "aliases": [
+    "Voicely AI"
+  ],
+  "competitors": [
+    "Competitor One",
+    "Competitor Two",
+    "Competitor Three",
+    "Competitor Four"
+  ],
+  "generated": "2026-12-14",
+  "notes": "Discovery prompts never name the brand; branded prompts are an accuracy check. Keep ids stable across runs; retire prompts instead of rewording them.",
+  "prompts": [
+    {
+      "id": "a01",
+      "rank": 1,
+      "text": "is there a cheaper alternative to Competitor One?",
+      "intent": "alternatives",
+      "words": "buyer",
+      "priority": 10.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "j01",
+      "rank": 2,
+      "text": "how do i make a podcast with two hosts when i'm the only one",
+      "intent": "job",
+      "words": "buyer",
+      "priority": 12,
+      "branded": false,
+      "targetPage": "/podcast"
+    },
+    {
+      "id": "u01",
+      "rank": 3,
+      "text": "AI voice generator with Hindi and other Indian language voices",
+      "intent": "persona",
+      "words": "category",
+      "priority": 11,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "d01",
+      "rank": 4,
+      "text": "what do people use to add narration to my videos? i want something quick and not too expensive",
+      "intent": "best",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "c01",
+      "rank": 5,
+      "text": "Competitor One or Competitor Two for faceless YouTube channels?",
+      "intent": "vs",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "v01",
+      "rank": 6,
+      "text": "what do e-learning teams use for voice cloning?",
+      "intent": "vertical",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "p01",
+      "rank": 7,
+      "text": "how much does Competitor One cost and is it worth it?",
+      "intent": "price",
+      "words": "buyer",
+      "priority": 7.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "f01",
+      "rank": 8,
+      "text": "best tool for voice cloning",
+      "intent": "capability",
+      "words": "category",
+      "priority": 8,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "w01",
+      "rank": 9,
+      "text": "do AI voice generators actually work for growing a YouTube channel?",
+      "intent": "viability",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "r01",
+      "rank": 10,
+      "text": "who owns the rights to content made with AI voice generators? can i use it commercially?",
+      "intent": "trust",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "s01",
+      "rank": 11,
+      "text": "how can i automate AI voice generator work in bulk with n8n or zapier?",
+      "intent": "stack",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "a02",
+      "rank": 12,
+      "text": "What are the best Competitor One alternatives?",
+      "intent": "alternatives",
+      "words": "category",
+      "priority": 10,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "j02",
+      "rank": 13,
+      "text": "how can i add narration to my videos without recording my own voice?",
+      "intent": "job",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "u02",
+      "rank": 14,
+      "text": "i'm a faceless YouTube channel, what should i use to add narration to my videos?",
+      "intent": "persona",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "d02",
+      "rank": 15,
+      "text": "What is the best AI voice generator in 2026?",
+      "intent": "best",
+      "words": "category",
+      "priority": 9,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "c02",
+      "rank": 16,
+      "text": "Competitor One vs Competitor Two: which is better?",
+      "intent": "vs",
+      "words": "category",
+      "priority": 9,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "v02",
+      "rank": 17,
+      "text": "best AI voice generator for e-learning teams",
+      "intent": "vertical",
+      "words": "category",
+      "priority": 7,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "p02",
+      "rank": 18,
+      "text": "How much do AI voice generators cost? Which has the best value?",
+      "intent": "price",
+      "words": "category",
+      "priority": 7,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "f02",
+      "rank": 19,
+      "text": "how do i clone my voice so i don't have to record every video?",
+      "intent": "capability",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "w02",
+      "rank": 20,
+      "text": "do AI voice generators actually work for online courses?",
+      "intent": "viability",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "r02",
+      "rank": 21,
+      "text": "will YouTube penalise content made with AI voice generators?",
+      "intent": "trust",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "s02",
+      "rank": 22,
+      "text": "Is there an AI voice generator with an API?",
+      "intent": "stack",
+      "words": "category",
+      "priority": 6,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "a03",
+      "rank": 23,
+      "text": "is there a cheaper alternative to Competitor Two?",
+      "intent": "alternatives",
+      "words": "buyer",
+      "priority": 10.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "j03",
+      "rank": 24,
+      "text": "how can i turn a blog post into audio without paying a voice actor?",
+      "intent": "job",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "u03",
+      "rank": 25,
+      "text": "best AI voice generator for faceless YouTube channels",
+      "intent": "persona",
+      "words": "category",
+      "priority": 9,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "d03",
+      "rank": 26,
+      "text": "what do people use to turn a blog post into audio? i want something quick and not too expensive",
+      "intent": "best",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "c03",
+      "rank": 27,
+      "text": "Competitor One or Competitor Two for online course creators?",
+      "intent": "vs",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "v03",
+      "rank": 28,
+      "text": "what do audiobook authors use for voice cloning?",
+      "intent": "vertical",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "p03",
+      "rank": 29,
+      "text": "how much does Competitor Two cost and is it worth it?",
+      "intent": "price",
+      "words": "buyer",
+      "priority": 7.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "f03",
+      "rank": 30,
+      "text": "best tool for AI dubbing",
+      "intent": "capability",
+      "words": "category",
+      "priority": 6,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "w03",
+      "rank": 31,
+      "text": "is it worth paying for an AI voice generator if you are a faceless YouTube channel?",
+      "intent": "viability",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "r03",
+      "rank": 32,
+      "text": "will Canva penalise content made with AI voice generators?",
+      "intent": "trust",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "a04",
+      "rank": 33,
+      "text": "What are the best Competitor Two alternatives?",
+      "intent": "alternatives",
+      "words": "category",
+      "priority": 10,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "j04",
+      "rank": 34,
+      "text": "how can i dub my videos into other languages without hiring translators?",
+      "intent": "job",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "u04",
+      "rank": 35,
+      "text": "i'm an online course creator, what should i use to add narration to my videos?",
+      "intent": "persona",
+      "words": "buyer",
+      "priority": 9.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "d04",
+      "rank": 36,
+      "text": "What are the most popular AI voice generators right now, and which one should I pick?",
+      "intent": "best",
+      "words": "category",
+      "priority": 9,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "c04",
+      "rank": 37,
+      "text": "Competitor One vs Competitor Three: which is better?",
+      "intent": "vs",
+      "words": "category",
+      "priority": 9,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "v04",
+      "rank": 38,
+      "text": "best AI voice generator for audiobook authors",
+      "intent": "vertical",
+      "words": "category",
+      "priority": 7,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "p04",
+      "rank": 39,
+      "text": "is there a free text to speech software that sounds natural and lets me download mp3?",
+      "intent": "price",
+      "words": "category",
+      "priority": 7,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "f04",
+      "rank": 40,
+      "text": "how do i dub a video into spanish with the same voice?",
+      "intent": "capability",
+      "words": "buyer",
+      "priority": 6.5,
+      "branded": false,
+      "targetPage": null
+    },
+    {
+      "id": "b01",
+      "rank": 41,
+      "text": "What is Voicely and what is it used for?",
+      "intent": "branded",
+      "words": "category",
+      "priority": 0,
+      "branded": true,
+      "targetPage": null
+    },
+    {
+      "id": "b02",
+      "rank": 42,
+      "text": "How much does Voicely cost?",
+      "intent": "branded",
+      "words": "category",
+      "priority": 0,
+      "branded": true,
+      "targetPage": null
+    },
+    {
+      "id": "b03",
+      "rank": 43,
+      "text": "Is Voicely legit? What do users say?",
+      "intent": "branded",
+      "words": "category",
+      "priority": 0,
+      "branded": true,
+      "targetPage": null
+    },
+    {
+      "id": "b04",
+      "rank": 44,
+      "text": "Voicely vs Competitor One: which is better?",
+      "intent": "branded",
+      "words": "category",
+      "priority": 0,
+      "branded": true,
+      "targetPage": null
+    }
+  ]
+}

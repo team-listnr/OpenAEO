@@ -1,0 +1,30 @@
+{
+  "brand": "Voicely",
+  "domain": "voicely.example",
+  "aliases": ["Voicely AI"],
+  "category": "AI voice generator",
+  "category_synonyms": ["text to speech software", "AI voiceover tool"],
+  "competitors": ["Competitor One", "Competitor Two", "Competitor Three", "Competitor Four"],
+  "audiences": ["faceless YouTube channels", "online course creators", "small marketing agencies", "podcasters"],
+  "jobs": [
+    {"job": "add narration to my videos", "obstacle": "recording my own voice"},
+    {"job": "turn a blog post into audio", "obstacle": "paying a voice actor"},
+    {"job": "dub my videos into other languages", "obstacle": "hiring translators"}
+  ],
+  "verticals": ["e-learning teams", "audiobook authors"],
+  "platforms": ["YouTube", "Canva"],
+  "niches": ["Hindi and other Indian language voices"],
+  "differentiators": ["voice cloning"],
+  "features": [
+    {"name": "voice cloning", "verb": "clone my voice so i don't have to record every video"},
+    {"name": "AI dubbing", "verb": "dub a video into spanish with the same voice"}
+  ],
+  "goals": ["growing a YouTube channel", "online courses"],
+  "free_needs": ["sounds natural and lets me download mp3"],
+  "has_api": true,
+  "has_mcp": false,
+  "year": 2026,
+  "custom_prompts": [
+    {"text": "how do i make a podcast with two hosts when i'm the only one", "intent": "job", "words": "buyer", "targetPage": "/podcast"}
+  ]
+}

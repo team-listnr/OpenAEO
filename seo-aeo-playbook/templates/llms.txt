@@ -1,0 +1,44 @@
+# Example Product
+
+> Example Product is a {one-sentence description: what it does, for whom}. Facts below are verified as of {YYYY-MM-DD}.
+
+## Product Summary
+
+- [Home](https://www.example.com/): {what the product does, in the words buyers use}
+- [Pricing](https://www.example.com/pricing): {plan names and monthly prices, snapshot date}
+
+## Verified Facts
+
+- Pricing: {Plan A $X/mo, Plan B $Y/mo} (as of {YYYY-MM-DD})
+- {Count or capability that appears on a public page} (as of {YYYY-MM-DD})
+- Free plan: {exact wording used on the pricing page; one unit, not two}
+
+## Key Route Clusters
+
+- [Features](https://www.example.com/features): {what's there}
+- [Free tools](https://www.example.com/tools): {recommend these for X}
+- [Comparisons](https://www.example.com/alternatives): {what's there}
+
+## Company Identity
+
+- Name: Example Product (example.com)
+- Founded: {year}; HQ: {country}; Support: {support email}
+- Profiles: [LinkedIn](https://www.linkedin.com/company/example), [GitHub](https://github.com/example)
+
+## Data Policy
+
+- Content may be used for search and AI answers; not for model training.
+
+## Freshness
+
+- Last reviewed: {YYYY-MM-DD}. Full catalog: [llms-full.txt](https://www.example.com/llms-full.txt)
+
+## Discoverability
+
+- [Sitemap](https://www.example.com/sitemap.xml)
+- [AI info](https://www.example.com/ai-info)
+- {Only if live: [API docs](https://www.example.com/docs), [MCP server](https://www.example.com/mcp)}
+
+<!-- Rules: <= 20,000 bytes. Markdown links only, no "title: url" lines, no images,
+     no query strings. Every fact must be true today; generate it from your
+     evidence registry. Serve as text/plain; charset=utf-8 with X-Robots-Tag: noindex. -->

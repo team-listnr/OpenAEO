@@ -1,0 +1,5 @@
+[
+  {"source": "/blog/old-duplicate-post", "destination": "/blog/canonical-post"},
+  {"source": "/blog/another-duplicate", "destination": "/blog/canonical-post"},
+  {"source": "/Tools", "destination": "/tools"}
+]

@@ -1,0 +1,16 @@
+# robots.txt template (seo-aeo-playbook)
+# One group for everyone. If you add named-bot groups, a bot that finds its own
+# name obeys ONLY that group, so repeat every Disallow and the Content-Signal
+# line inside each named group.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /api/
+# Disallow: /app/
+# Disallow: /admin/
+
+Sitemap: https://www.example.com/sitemap.xml
+
+# Also send the HTTP header on every response:
+#   Content-Usage: train-ai=n, search=y
